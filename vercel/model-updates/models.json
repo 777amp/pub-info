@@ -34618,10 +34618,9 @@
         }
       ],
       "pricing": {
-        "input": "0.000000035",
-        "output": "0.0000001405",
-        "input_cache_read": "0.0000000015",
-        "varies_by_provider": true
+        "input": "0.00000007",
+        "output": "0.000000281",
+        "input_cache_read": "0.000000003"
       }
     },
     {
