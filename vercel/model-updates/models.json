@@ -5661,8 +5661,7 @@
         "tool-use",
         "vision",
         "explicit-caching",
-        "structured-output",
-        "web-search"
+        "structured-output"
       ],
       "regions": [
         "eu",
@@ -10378,8 +10377,8 @@
         ]
       },
       "pricing": {
-        "input": "0.00001",
-        "speech_input_character_cost": "0.00001"
+        "input": "0.00005",
+        "speech_input_character_cost": "0.00005"
       }
     },
     {
@@ -10505,7 +10504,7 @@
       "context_window": 1000000,
       "max_tokens": 65535,
       "type": "language",
-      "zdr": "some",
+      "zdr": "all",
       "no_training": "all",
       "tags": [
         "file-input",
@@ -10595,76 +10594,6 @@
             "input_cache_read": "0.00000003"
           }
         }
-      }
-    },
-    {
-      "id": "google/gemini-2.5-flash-batch",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1742428800,
-      "owned_by": "google",
-      "name": "Gemini 2.5 Flash (Batch)",
-      "description": "Gemini 2.5 Flash is a thinking model that offers great, well-rounded capabilities. It is designed to offer a balance between price and performance with multimodal support and a 1M token context window.",
-      "context_window": 1000000,
-      "max_tokens": 64000,
-      "type": "language",
-      "zdr": "none",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "implicit-caching",
-        "structured-output"
-      ],
-      "supported_specifications": [
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ]
-        },
-        {
-          "type": "budget_tokens"
-        }
-      ],
-      "knowledge": "2025-01",
-      "pricing": {
-        "input": "0.00000015",
-        "output": "0.00000125",
-        "input_cache_read": "0.00000003"
       }
     },
     {
@@ -10947,7 +10876,7 @@
       "context_window": 1048576,
       "max_tokens": 65535,
       "type": "language",
-      "zdr": "some",
+      "zdr": "all",
       "no_training": "all",
       "tags": [
         "file-input",
@@ -11143,106 +11072,6 @@
             ]
           }
         }
-      }
-    },
-    {
-      "id": "google/gemini-2.5-pro-batch",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1742428800,
-      "owned_by": "google",
-      "name": "Gemini 2.5 Pro (Batch)",
-      "description": "Gemini 2.5 Pro is our most advanced reasoning Gemini model, capable of solving complex problems. Gemini 2.5 Pro can comprehend vast datasets and challenging problems from different information sources, including text, audio, images, video, and even entire code repositories.",
-      "context_window": 1048576,
-      "max_tokens": 65535,
-      "type": "language",
-      "zdr": "none",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "implicit-caching",
-        "structured-output"
-      ],
-      "supported_specifications": [
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        },
-        {
-          "type": "budget_tokens",
-          "min": 128
-        }
-      ],
-      "knowledge": "2025-01",
-      "pricing": {
-        "input": "0.000000625",
-        "input_tiers": [
-          {
-            "cost": "0.000000625",
-            "min": 0,
-            "max": 200001
-          },
-          {
-            "cost": "0.00000125",
-            "min": 200001
-          }
-        ],
-        "output": "0.000005",
-        "output_tiers": [
-          {
-            "cost": "0.000005",
-            "min": 0,
-            "max": 200001
-          },
-          {
-            "cost": "0.0000075",
-            "min": 200001
-          }
-        ],
-        "input_cache_read": "0.000000125",
-        "input_cache_read_tiers": [
-          {
-            "cost": "0.000000125",
-            "min": 0,
-            "max": 200001
-          },
-          {
-            "cost": "0.00000025",
-            "min": 200001
-          }
-        ]
       }
     },
     {
@@ -13076,28 +12905,28 @@
         }
       ],
       "pricing": {
-        "input": "0.000002",
-        "output": "0.00001",
-        "input_cache_read": "0.0000001",
+        "input": "0.000004",
+        "output": "0.00002",
+        "input_cache_read": "0.0000002",
         "web_search": "14",
         "maps_search": "14",
         "service_tiers": {
           "priority": {
-            "input": "0.0000036",
-            "output": "0.000018",
-            "input_cache_read": "0.00000018"
+            "input": "0.0000072",
+            "output": "0.000036",
+            "input_cache_read": "0.00000036"
           }
         },
         "regional": {
           "eu": {
-            "input": "0.0000022",
-            "output": "0.000011",
-            "input_cache_read": "0.00000011"
+            "input": "0.0000044",
+            "output": "0.000022",
+            "input_cache_read": "0.00000022"
           },
           "us": {
-            "input": "0.0000022",
-            "output": "0.000011",
-            "input_cache_read": "0.00000011"
+            "input": "0.0000044",
+            "output": "0.000022",
+            "input_cache_read": "0.00000022"
           }
         }
       }
@@ -13168,28 +12997,28 @@
         }
       ],
       "pricing": {
-        "input": "0.000002",
-        "output": "0.00001",
-        "input_cache_read": "0.0000001",
+        "input": "0.000004",
+        "output": "0.00002",
+        "input_cache_read": "0.0000002",
         "web_search": "14",
         "maps_search": "14",
         "service_tiers": {
           "priority": {
-            "input": "0.0000036",
-            "output": "0.000018",
-            "input_cache_read": "0.00000018"
+            "input": "0.0000072",
+            "output": "0.000036",
+            "input_cache_read": "0.00000036"
           }
         },
         "regional": {
           "eu": {
-            "input": "0.0000022",
-            "output": "0.000011",
-            "input_cache_read": "0.00000011"
+            "input": "0.0000044",
+            "output": "0.000022",
+            "input_cache_read": "0.00000022"
           },
           "us": {
-            "input": "0.0000022",
-            "output": "0.000011",
-            "input_cache_read": "0.00000011"
+            "input": "0.0000044",
+            "output": "0.000022",
+            "input_cache_read": "0.00000022"
           }
         }
       }
@@ -31009,78 +30838,6 @@
       }
     },
     {
-      "id": "openai/gpt-image-1-mini",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1759708800,
-      "owned_by": "openai",
-      "name": "GPT Image 1 Mini",
-      "description": "A cost-efficient version of GPT Image 1. It is a natively multimodal language model that accepts both text and image inputs, and produces image outputs.",
-      "context_window": 0,
-      "max_tokens": 0,
-      "type": "image",
-      "zdr": "none",
-      "no_training": "all",
-      "tags": [
-        "image-generation",
-        "implicit-caching"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "image"
-        ]
-      },
-      "pricing": {
-        "input": "0.000002",
-        "output": "0.000008",
-        "input_cache_read": "0.0000002"
-      }
-    },
-    {
-      "id": "openai/gpt-image-1.5",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1765843200,
-      "owned_by": "openai",
-      "name": "GPT Image 1.5",
-      "description": "GPT Image 1.5 is OpenAI's latest image generation model, with better instruction following and adherence to prompts.",
-      "context_window": 0,
-      "max_tokens": 0,
-      "type": "image",
-      "zdr": "none",
-      "no_training": "all",
-      "tags": [
-        "image-generation",
-        "implicit-caching"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "image"
-        ]
-      },
-      "pricing": {
-        "input": "0.000005",
-        "output": "0.000032",
-        "input_cache_read": "0.00000125"
-      }
-    },
-    {
       "id": "openai/gpt-image-2",
       "object": "model",
       "created": 1755815280,
@@ -33966,9 +33723,9 @@
         }
       ],
       "pricing": {
-        "input": "0.00000095",
-        "output": "0.000004",
-        "input_cache_read": "0.00000015",
+        "input": "0.0000019",
+        "output": "0.000006",
+        "input_cache_read": "0.0000003",
         "web_search": "7"
       }
     },
@@ -34122,6 +33879,48 @@
       }
     },
     {
+      "id": "scaledown/toolcall",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796083200,
+      "owned_by": "scaledown",
+      "name": "Toolcall",
+      "description": "ScaleDown Toolcall is a task-specific model for tool selection. Given a conversation and up to 64 function tool definitions, it returns exactly one tool call in the OpenAI tool_calls format, constrained to the supplied tools so the function name always exists and the arguments validate against that tool's JSON schema. It never returns text, and streaming is not supported.",
+      "context_window": 1000000,
+      "max_tokens": 0,
+      "type": "language",
+      "zdr": "none",
+      "no_training": "none",
+      "tags": [
+        "tool-use"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice"
+      ],
+      "temperature": true,
+      "pricing": {
+        "input": "0",
+        "output": "0"
+      }
+    },
+    {
       "id": "stealth/glyph-cluster",
       "object": "model",
       "created": 1755815280,
@@ -34243,6 +34042,72 @@
       }
     },
     {
+      "id": "stepfun/step-5",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1795996800,
+      "owned_by": "stepfun",
+      "name": "Step 5",
+      "description": "Step 5 is StepFun's flagship model for agentic work, including software engineering, knowledge work, web design, and interactive applications. It accepts text, image, and video input with a 1M-token context window, and supports tool calling, structured outputs, prompt caching, and adjustable reasoning effort from low to max.",
+      "context_window": 1000000,
+      "max_tokens": 64000,
+      "type": "language",
+      "zdr": "none",
+      "no_training": "none",
+      "tags": [
+        "implicit-caching",
+        "reasoning",
+        "structured-output",
+        "tool-use",
+        "video-input",
+        "vision"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.000001",
+        "output": "0.0000027",
+        "input_cache_read": "0.0000001"
+      }
+    },
+    {
       "id": "stepfun/step-5-preview",
       "object": "model",
       "created": 1755815280,
@@ -34291,8 +34156,12 @@
       "temperature": true,
       "reasoning_options": [
         {
+          "type": "toggle"
+        },
+        {
           "type": "effort",
           "values": [
+            "none",
             "low",
             "medium",
             "high"
@@ -34767,14 +34636,14 @@
       "max_tokens": 1000000,
       "type": "language",
       "zdr": "some",
-      "no_training": "all",
+      "no_training": "some",
       "tags": [
         "implicit-caching",
         "reasoning",
-        "structured-output",
         "tool-use",
-        "vision",
-        "open-weights"
+        "open-weights",
+        "structured-output",
+        "vision"
       ],
       "supported_specifications": [
         "v2",
