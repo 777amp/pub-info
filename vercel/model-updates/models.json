@@ -2953,6 +2953,83 @@
       }
     },
     {
+      "id": "amazon/ergo-1.0",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796083200,
+      "owned_by": "amazon",
+      "name": "Ergo 1.0",
+      "description": "Amazon Ergo 1.0 on Amazon Bedrock, served through Global cross-Region inference by default and US Geo cross-Region inference through the geo-us endpoint. It has a 1,048,576-token context window, up to 131,072 output tokens, adjustable reasoning effort (low through max), tool calling, structured outputs, and implicit and explicit prompt caching. Text input only.",
+      "context_window": 1048576,
+      "max_tokens": 131072,
+      "type": "language",
+      "zdr": "some",
+      "no_training": "some",
+      "tags": [
+        "explicit-caching",
+        "implicit-caching",
+        "reasoning",
+        "structured-output",
+        "tool-use",
+        "open-weights"
+      ],
+      "regions": [
+        "us"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.000001",
+        "output": "0.000003",
+        "input_cache_read": "0.00000003",
+        "input_cache_write": "0.00000125",
+        "varies_by_provider": true,
+        "regional": {
+          "us": {
+            "input": "0.0000011",
+            "output": "0.0000033",
+            "input_cache_read": "0.000000033",
+            "input_cache_write": "0.000001375"
+          }
+        }
+      }
+    },
+    {
       "id": "amazon/nova-2-lite",
       "object": "model",
       "created": 1755815280,
@@ -9075,9 +9152,6 @@
             "medium",
             "high"
           ]
-        },
-        {
-          "type": "budget_tokens"
         }
       ],
       "knowledge": "2025-05",
@@ -9399,9 +9473,9 @@
       "released": 1788825600,
       "owned_by": "deepseek",
       "name": "DeepSeek V4.1 Flash",
-      "description": "DeepSeek V4.1 Flash served by DigitalOcean for multimodal reasoning, tool calling, and structured output.",
+      "description": "DeepSeek V4.1 Flash is an AI model from DeepSeek designed for fast, efficient multimodal interactions. It combines native multimodal capabilities with a new architecture focused on stronger performance, faster responses, and lower computational cost.",
       "context_window": 1048576,
-      "max_tokens": 1048576,
+      "max_tokens": 32768,
       "type": "language",
       "zdr": "some",
       "no_training": "some",
@@ -9461,7 +9535,7 @@
       "pricing": {
         "input": "0.0000003",
         "output": "0.0000012",
-        "input_cache_read": "0.000000006",
+        "input_cache_read": "0.000000007",
         "varies_by_provider": true,
         "fast": {
           "input": "0.0000006",
@@ -9707,9 +9781,9 @@
         }
       ],
       "pricing": {
-        "input": "0.0000024",
-        "output": "0.0000096",
-        "input_cache_read": "0.000000048"
+        "input": "0.0000012",
+        "output": "0.0000048",
+        "input_cache_read": "0.000000024"
       }
     },
     {
@@ -10404,6 +10478,7 @@
           "audio"
         ]
       },
+      "deprecated_at": 1798675200000,
       "pricing": {
         "input": "0.000015",
         "speech_input_character_cost": "0.000015"
@@ -10466,6 +10541,62 @@
       }
     },
     {
+      "id": "fish-audio/s3-pro",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796169600,
+      "owned_by": "fish-audio",
+      "name": "S3 Pro",
+      "description": "S3 Pro is Fish Audio's text-to-speech model for voice agents. It is faster, more natural and more accurate than S2.1 Pro, at the same price.",
+      "type": "speech",
+      "zdr": "none",
+      "no_training": "none",
+      "supported_specifications": [
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "pricing": {
+        "input": "0",
+        "speech_input_character_cost": "0"
+      }
+    },
+    {
+      "id": "fish-audio/s3-pro-free",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796169600,
+      "owned_by": "fish-audio",
+      "name": "S3 Pro Free",
+      "description": "S3 Pro Free is the same S3 Pro text-to-speech model on Fish Audio's free endpoint. It is slower and less reliable, with no latency or uptime guarantees, so it is not suited to realtime use.",
+      "type": "speech",
+      "zdr": "none",
+      "no_training": "none",
+      "supported_specifications": [
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "pricing": {
+        "input": "0",
+        "speech_input_character_cost": "0"
+      }
+    },
+    {
       "id": "fish-audio/transcribe-1",
       "object": "model",
       "created": 1755815280,
@@ -10488,9 +10619,38 @@
           "text"
         ]
       },
+      "deprecated_at": 1798675200000,
       "pricing": {
         "input": "0.0000000001",
         "transcription_duration_cost_per_second": "0.0001"
+      }
+    },
+    {
+      "id": "fish-audio/transcribe-2-pro",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796169600,
+      "owned_by": "fish-audio",
+      "name": "Transcribe 2 Pro",
+      "description": "Transcribe 2 Pro is Fish Audio's batch speech-to-text model for recordings, with better accuracy and speaker diarization. Send an audio file and get back the transcript, its duration, and timestamped segments, with speaker markers for multi-speaker audio.",
+      "type": "transcription",
+      "zdr": "none",
+      "no_training": "none",
+      "supported_specifications": [
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "input": "0",
+        "transcription_duration_cost_per_second": "0"
       }
     },
     {
@@ -14278,49 +14438,49 @@
           {
             "resolution": "480p",
             "mode": "text_to_video",
-            "cost_per_second": "0.01"
+            "cost_per_second": "0.02"
           },
           {
             "resolution": "768p",
             "mode": "text_to_video",
-            "cost_per_second": "0.018"
-          },
-          {
-            "resolution": "1080p",
-            "mode": "text_to_video",
-            "cost_per_second": "0.05"
-          },
-          {
-            "resolution": "2k",
-            "mode": "text_to_video",
-            "cost_per_second": "0.05"
-          },
-          {
-            "resolution": "480p",
-            "mode": "image_to_video",
-            "cost_per_second": "0.01"
-          },
-          {
-            "resolution": "768p",
-            "mode": "image_to_video",
-            "cost_per_second": "0.018"
-          },
-          {
-            "resolution": "1080p",
-            "mode": "image_to_video",
-            "cost_per_second": "0.05"
-          },
-          {
-            "resolution": "2k",
-            "mode": "image_to_video",
-            "cost_per_second": "0.05"
-          },
-          {
-            "resolution": "480p",
-            "mode": "reference_to_video",
             "cost_per_second": "0.035"
           },
           {
+            "resolution": "1080p",
+            "mode": "text_to_video",
+            "cost_per_second": "0.075"
+          },
+          {
+            "resolution": "2k",
+            "mode": "text_to_video",
+            "cost_per_second": "0.075"
+          },
+          {
+            "resolution": "480p",
+            "mode": "image_to_video",
+            "cost_per_second": "0.02"
+          },
+          {
+            "resolution": "768p",
+            "mode": "image_to_video",
+            "cost_per_second": "0.035"
+          },
+          {
+            "resolution": "1080p",
+            "mode": "image_to_video",
+            "cost_per_second": "0.075"
+          },
+          {
+            "resolution": "2k",
+            "mode": "image_to_video",
+            "cost_per_second": "0.075"
+          },
+          {
+            "resolution": "480p",
+            "mode": "reference_to_video",
+            "cost_per_second": "0.025"
+          },
+          {
             "resolution": "768p",
             "mode": "reference_to_video",
             "cost_per_second": "0.05"
@@ -14328,60 +14488,84 @@
           {
             "resolution": "1080p",
             "mode": "reference_to_video",
-            "cost_per_second": "0.09"
+            "cost_per_second": "0.08"
           },
           {
             "resolution": "2k",
             "mode": "reference_to_video",
-            "cost_per_second": "0.09"
+            "cost_per_second": "0.095"
           },
           {
             "duration_over_seconds": 15,
             "resolution": "480p",
             "mode": "text_to_video",
-            "cost_per_second": "0.045"
+            "cost_per_second": "0.02"
           },
           {
             "duration_over_seconds": 15,
             "resolution": "768p",
             "mode": "text_to_video",
-            "cost_per_second": "0.075"
+            "cost_per_second": "0.035"
           },
           {
             "duration_over_seconds": 15,
             "resolution": "1080p",
             "mode": "text_to_video",
-            "cost_per_second": "0.105"
+            "cost_per_second": "0.075"
           },
           {
             "duration_over_seconds": 15,
             "resolution": "2k",
             "mode": "text_to_video",
-            "cost_per_second": "0.105"
+            "cost_per_second": "0.075"
           },
           {
             "duration_over_seconds": 15,
             "resolution": "480p",
             "mode": "image_to_video",
-            "cost_per_second": "0.045"
+            "cost_per_second": "0.02"
           },
           {
             "duration_over_seconds": 15,
             "resolution": "768p",
             "mode": "image_to_video",
-            "cost_per_second": "0.075"
+            "cost_per_second": "0.035"
           },
           {
             "duration_over_seconds": 15,
             "resolution": "1080p",
             "mode": "image_to_video",
-            "cost_per_second": "0.105"
+            "cost_per_second": "0.075"
           },
           {
             "duration_over_seconds": 15,
             "resolution": "2k",
             "mode": "image_to_video",
-            "cost_per_second": "0.105"
+            "cost_per_second": "0.075"
+          },
+          {
+            "duration_over_seconds": 15,
+            "resolution": "480p",
+            "mode": "reference_to_video",
+            "cost_per_second": "0.025"
+          },
+          {
+            "duration_over_seconds": 15,
+            "resolution": "768p",
+            "mode": "reference_to_video",
+            "cost_per_second": "0.05"
+          },
+          {
+            "duration_over_seconds": 15,
+            "resolution": "1080p",
+            "mode": "reference_to_video",
+            "cost_per_second": "0.08"
+          },
+          {
+            "duration_over_seconds": 15,
+            "resolution": "2k",
+            "mode": "reference_to_video",
+            "cost_per_second": "0.095"
           }
         ]
       }
@@ -15793,6 +15977,39 @@
       "owned_by": "liquid",
       "name": "Liquid d1.2 Ultra",
       "description": "Liquid d1.2-ultra is Liquid AI's most accurate decision model for classification, routing, and scoring across text and images. It answers typed yes/no, multiple-choice, and scale questions in a single forward pass and returns calibrated probabilities without generating output tokens, for demanding tasks such as document review and visual inspection.",
+      "context_window": 65536,
+      "max_tokens": 0,
+      "type": "evaluation",
+      "zdr": "none",
+      "no_training": "none",
+      "tags": [
+        "vision"
+      ],
+      "supported_specifications": [
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "input": "0.000000042",
+        "output": "0"
+      }
+    },
+    {
+      "id": "liquid/d1.3-ultra",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796083200,
+      "owned_by": "liquid",
+      "name": "Liquid d1.3 Ultra",
+      "description": "Liquid d1.3-ultra is a decision model for classification, routing, and scoring across text and images. It answers typed yes/no, multiple-choice, and scale questions in a single forward pass and returns calibrated probabilities without generating output tokens, with a 65,536-token input limit per question, images included.",
       "context_window": 65536,
       "max_tokens": 0,
       "type": "evaluation",
@@ -19258,90 +19475,6 @@
       }
     },
     {
-      "id": "nace-ai/drex-max-finance",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1794182400,
-      "owned_by": "nace-ai",
-      "name": "Drex Max Finance",
-      "description": "Drex Max Finance is Nace AI's multimodal evaluation model for financial workflows. It answers boolean, choice, and score questions over text and images with calibrated probabilities. Its 262,144-token limit covers the whole request, including shared state, images, questions, formatting, and decision markers.",
-      "context_window": 262144,
-      "max_tokens": 0,
-      "type": "evaluation",
-      "zdr": "none",
-      "no_training": "none",
-      "tags": [
-        "vision",
-        "open-weights"
-      ],
-      "regions": [
-        "us"
-      ],
-      "supported_specifications": [
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "pricing": {
-        "input": "0.00000003",
-        "output": "0",
-        "regional": {
-          "us": {
-            "input": "0.00000003"
-          }
-        }
-      }
-    },
-    {
-      "id": "nace-ai/drex-max-v1.1",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1794182400,
-      "owned_by": "nace-ai",
-      "name": "Drex Max v1.1",
-      "description": "Drex Max v1.1 is Nace AI's multimodal evaluation model for boolean, choice, and score questions over text and images. It returns structured answers and probability distributions. Its 262,144-token limit applies to the whole packed request, including shared state, images, all questions, formatting, and decision markers.",
-      "context_window": 262144,
-      "max_tokens": 0,
-      "type": "evaluation",
-      "zdr": "none",
-      "no_training": "none",
-      "tags": [
-        "vision",
-        "open-weights"
-      ],
-      "regions": [
-        "us"
-      ],
-      "supported_specifications": [
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "pricing": {
-        "input": "0.00000003",
-        "output": "0",
-        "regional": {
-          "us": {
-            "input": "0.00000003"
-          }
-        }
-      }
-    },
-    {
       "id": "nace-ai/drex-max-v1.2",
       "object": "model",
       "created": 1755815280,
@@ -19373,11 +19506,11 @@
         ]
       },
       "pricing": {
-        "input": "0.00000003",
+        "input": "0.00000004",
         "output": "0",
         "regional": {
           "us": {
-            "input": "0.00000003"
+            "input": "0.00000004"
           }
         }
       }
@@ -33283,81 +33416,13 @@
       "context_window": 1048576,
       "max_tokens": 131072,
       "type": "language",
-      "zdr": "some",
-      "no_training": "some",
+      "zdr": "all",
+      "no_training": "all",
       "tags": [
         "implicit-caching",
         "reasoning",
         "structured-output",
         "tool-use",
-        "open-weights",
-        "free"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        }
-      ],
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "pricing": {
-        "input": "0",
-        "output": "0",
-        "varies_by_provider": true
-      }
-    },
-    {
-      "id": "reflection/beam-free",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1792108800,
-      "owned_by": "reflection",
-      "name": "Beam 1.0 (Free)",
-      "description": "Beam is Reflection’s reasoning model for coding and agentic workflows, combining strong coding capabilities with fast, low-latency inference.",
-      "context_window": 1048576,
-      "max_tokens": 131072,
-      "type": "language",
-      "zdr": "none",
-      "no_training": "none",
-      "tags": [
-        "implicit-caching",
-        "reasoning",
-        "structured-output",
-        "tool-use",
-        "free",
         "open-weights"
       ],
       "supported_specifications": [
@@ -33400,6 +33465,70 @@
       "interleaved": {
         "field": "reasoning_content"
       },
+      "pricing": {
+        "input": "0.000000125",
+        "output": "0.0000004",
+        "input_cache_read": "0.000000015",
+        "varies_by_provider": true
+      }
+    },
+    {
+      "id": "reflection/beam-contributor",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796083200,
+      "owned_by": "reflection",
+      "name": "Beam 1.0 Contributor",
+      "description": "Beam 1.0 Contributor is Reflection's Beam reasoning model for coding and agentic workflows, offered free under contributor terms: Reflection may use prompts and outputs to improve its models.",
+      "context_window": 1048576,
+      "max_tokens": 131072,
+      "type": "language",
+      "zdr": "none",
+      "no_training": "none",
+      "tags": [
+        "implicit-caching",
+        "reasoning",
+        "structured-output",
+        "tool-use",
+        "open-weights"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
       "pricing": {
         "input": "0",
         "output": "0"
@@ -34175,6 +34304,103 @@
       }
     },
     {
+      "id": "subquadratic/subq-savant-1.4",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796169600,
+      "owned_by": "subquadratic",
+      "name": "SubQ Savant 1.4",
+      "description": "SubQ Savant 1.4 is Subquadratic's long-context reasoning model. It reads up to 4,194,304 tokens in one request, always reasons before it answers, and supports tool calling, JSON schema structured outputs, and image and PDF input.",
+      "context_window": 4194304,
+      "max_tokens": 4194304,
+      "type": "language",
+      "zdr": "none",
+      "no_training": "none",
+      "tags": [
+        "file-input",
+        "implicit-caching",
+        "reasoning",
+        "structured-output",
+        "tool-use",
+        "vision"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.0000001",
+        "output": "0.0000005",
+        "input_cache_read": "0.00000001"
+      }
+    },
+    {
+      "id": "subquadratic/subq-snap-1.2",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796169600,
+      "owned_by": "subquadratic",
+      "name": "SubQ Snap 1.2",
+      "description": "SubQ Snap 1.2 is Subquadratic's decision model for classification, routing, and scoring across text and images. It answers typed yes/no, multiple-choice, and scale questions about shared state and returns calibrated probabilities without generating output tokens, with a 393,216-token context window.",
+      "context_window": 393216,
+      "max_tokens": 0,
+      "type": "evaluation",
+      "zdr": "none",
+      "no_training": "none",
+      "tags": [
+        "vision"
+      ],
+      "supported_specifications": [
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "input": "0.00000004",
+        "output": "0"
+      }
+    },
+    {
       "id": "tencent/hy-mt2-lite",
       "object": "model",
       "created": 1755815280,
@@ -34641,9 +34867,9 @@
         "implicit-caching",
         "reasoning",
         "tool-use",
-        "open-weights",
+        "vision",
         "structured-output",
-        "vision"
+        "open-weights"
       ],
       "supported_specifications": [
         "v2",
@@ -38538,6 +38764,7 @@
         "explicit-caching"
       ],
       "regions": [
+        "au",
         "eu",
         "us"
       ],
@@ -38587,6 +38814,11 @@
           "input_cache_read": "0.00000021"
         },
         "regional": {
+          "au": {
+            "input": "0.000002",
+            "output": "0.000005",
+            "input_cache_read": "0.0000004"
+          },
           "eu": {
             "input": "0.00000154",
             "output": "0.00000484",
@@ -38881,6 +39113,91 @@
         "input": "0.00000037",
         "output": "0.00000125",
         "input_cache_read": "0.000000075"
+      }
+    },
+    {
+      "id": "zai/glm-5.4",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796083200,
+      "owned_by": "zai",
+      "name": "GLM 5.4",
+      "description": "GLM-5.4 on Baseten is Z.ai's first Loop Transformer model, served in fp8, built for coding and agentic work. It accepts text and image input and supports always-on reasoning, tool calling, structured outputs, and automatic prefix caching, with a 1,048,576-token context window.",
+      "context_window": 1048576,
+      "max_tokens": 262144,
+      "type": "language",
+      "zdr": "some",
+      "no_training": "some",
+      "tags": [
+        "implicit-caching",
+        "reasoning",
+        "structured-output",
+        "tool-use",
+        "vision"
+      ],
+      "regions": [
+        "au",
+        "eu",
+        "us"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.0000014",
+        "output": "0.0000044",
+        "input_cache_read": "0.00000014",
+        "varies_by_provider": true,
+        "regional": {
+          "au": {
+            "input": "0.0000028",
+            "output": "0.0000088",
+            "input_cache_read": "0.00000052"
+          },
+          "eu": {
+            "input": "0.00000154",
+            "output": "0.00000484",
+            "input_cache_read": "0.000000154"
+          },
+          "us": {
+            "input": "0.0000014",
+            "output": "0.0000044",
+            "input_cache_read": "0.00000014"
+          }
+        }
       }
     },
     {
