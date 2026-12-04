@@ -7072,6 +7072,94 @@
       "pricing": {}
     },
     {
+      "id": "bfl/flux-3.1-image",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796256000,
+      "owned_by": "bfl",
+      "name": "FLUX 3.1 Image",
+      "description": "FLUX 3.1 Image is Black Forest Labs’ image generation and editing model, served in its quality mode for typography, fine detail and multi-reference consistency. It supports text-to-image generation and editing with up to 10 reference images, at output sizes from about 1 megapixel up to 4K (about 16 megapixels).",
+      "context_window": 0,
+      "max_tokens": 0,
+      "type": "image",
+      "zdr": "none",
+      "no_training": "none",
+      "tags": [
+        "image-generation"
+      ],
+      "supported_specifications": [
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "pricing": {
+        "image": "0.015",
+        "image_dimension_quality_pricing": [
+          {
+            "size": "1024x1024",
+            "cost": "0.015"
+          },
+          {
+            "size": "1536x1536",
+            "cost": "0.021"
+          },
+          {
+            "size": "2048x2048",
+            "cost": "0.03"
+          },
+          {
+            "size": "2560x2560",
+            "cost": "0.065"
+          },
+          {
+            "size": "3584x3584",
+            "cost": "0.1015"
+          },
+          {
+            "size": "4096x4096",
+            "cost": "0.14"
+          },
+          {
+            "size": "1024x1024",
+            "quality": "fast",
+            "cost": "0.0075"
+          },
+          {
+            "size": "1536x1536",
+            "quality": "fast",
+            "cost": "0.012"
+          },
+          {
+            "size": "2048x2048",
+            "quality": "fast",
+            "cost": "0.02"
+          },
+          {
+            "size": "2560x2560",
+            "quality": "fast",
+            "cost": "0.033"
+          },
+          {
+            "size": "3584x3584",
+            "quality": "fast",
+            "cost": "0.0445"
+          },
+          {
+            "size": "4096x4096",
+            "quality": "fast",
+            "cost": "0.055"
+          }
+        ]
+      }
+    },
+    {
       "id": "bfl/flux-kontext-max",
       "object": "model",
       "created": 1755815280,
@@ -13567,8 +13655,12 @@
       "context_window": 0,
       "max_tokens": 0,
       "type": "embedding",
-      "zdr": "none",
+      "zdr": "some",
       "no_training": "all",
+      "regions": [
+        "eu",
+        "us"
+      ],
       "supported_specifications": [
         "v2",
         "v3",
@@ -13585,7 +13677,15 @@
       "knowledge": "2025-11",
       "pricing": {
         "input": "0.0000002",
-        "audio_input_token_cost": "0.0000065"
+        "audio_input_token_cost": "0.0000065",
+        "regional": {
+          "eu": {
+            "input": "0.00000022"
+          },
+          "us": {
+            "input": "0.00000022"
+          }
+        }
       }
     },
     {
@@ -17273,6 +17373,35 @@
       "pricing": {}
     },
     {
+      "id": "microsoft/mai-transcribe-2.5",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796256000,
+      "owned_by": "microsoft",
+      "name": "MAI-Transcribe-2.5",
+      "description": "MAI-Transcribe-2.5 is a multilingual speech-to-text model from Microsoft AI and the successor to MAI-Transcribe 2. It transcribes recorded audio for captions, call transcription, subtitling, accessibility, and other voice-enabled applications.",
+      "type": "transcription",
+      "zdr": "all",
+      "no_training": "all",
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "input": "0",
+        "transcription_duration_cost_per_second": "0.00002778"
+      }
+    },
+    {
       "id": "microsoft/mai-voice-2",
       "object": "model",
       "created": 1755815280,
@@ -18067,6 +18196,71 @@
         "output": "0.0000006",
         "input_cache_read": "0.000000015",
         "varies_by_provider": true
+      }
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796256000,
+      "owned_by": "minimax",
+      "name": "MiniMax M4",
+      "description": "MiniMax M4 is MiniMax's 3T-parameter flagship model with a 1M-token context window, built for long-horizon coding across large codebases. It reasons on every request with adjustable reasoning effort, supports tool use, and accepts text and image input.",
+      "context_window": 1000000,
+      "max_tokens": 262144,
+      "type": "language",
+      "zdr": "none",
+      "no_training": "none",
+      "tags": [
+        "implicit-caching",
+        "reasoning",
+        "structured-output",
+        "tool-use",
+        "vision",
+        "open-weights"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.0000008",
+        "output": "0.0000031",
+        "input_cache_read": "0.00000005"
       }
     },
     {
@@ -33347,13 +33541,13 @@
       }
     },
     {
-      "id": "recursive/flint-v1.0",
+      "id": "recursive/flint-v1.1",
       "object": "model",
       "created": 1755815280,
-      "released": 1794787200,
+      "released": 1796169600,
       "owned_by": "recursive",
-      "name": "Flint",
-      "description": "Flint is Recursive's open-weight mixture-of-experts model for agentic coding, with 40 billion total parameters and 2.5 billion active per token. It returns its reasoning alongside the answer and supports tool calling and structured outputs.",
+      "name": "Flint v1.1",
+      "description": "Flint v1.1 is an updated release of Recursive's open-weight mixture-of-experts model for agentic coding, with 40 billion total parameters and 2.5 billion active per token. It returns its reasoning alongside the answer and supports tool calling and structured outputs.",
       "context_window": 262144,
       "max_tokens": 262144,
       "type": "language",
@@ -39183,9 +39377,9 @@
         "varies_by_provider": true,
         "regional": {
           "au": {
-            "input": "0.0000028",
-            "output": "0.0000088",
-            "input_cache_read": "0.00000052"
+            "input": "0.0000021",
+            "output": "0.0000066",
+            "input_cache_read": "0.00000039"
           },
           "eu": {
             "input": "0.00000154",
