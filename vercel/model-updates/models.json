@@ -1750,6 +1750,80 @@
       }
     },
     {
+      "id": "alibaba/qwen4-35b-a3b",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796256000,
+      "owned_by": "alibaba",
+      "name": "Qwen 4 35B A3B",
+      "description": "Qwen 4 35B A3B is the first open-weight model in the Qwen 4 family: a natively multimodal mixture-of-experts model with 35 billion total and about 3 billion active parameters. It takes text, image, and video input with a 1M-token context window, and is built for agentic coding, professional knowledge work, long-document analysis, and high-volume serving.",
+      "context_window": 1000000,
+      "max_tokens": 262144,
+      "type": "language",
+      "zdr": "none",
+      "no_training": "all",
+      "tags": [
+        "reasoning",
+        "tool-use",
+        "structured-output",
+        "vision",
+        "video-input",
+        "implicit-caching",
+        "explicit-caching",
+        "open-weights"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ]
+        },
+        {
+          "type": "budget_tokens"
+        }
+      ],
+      "pricing": {
+        "input": "0.00000006",
+        "output": "0.00000036",
+        "input_cache_read": "0.000000003",
+        "input_cache_write": "0.000000075"
+      }
+    },
+    {
       "id": "alibaba/qwen4-max",
       "object": "model",
       "created": 1755815280,
@@ -1803,15 +1877,14 @@
         {
           "type": "effort",
           "values": [
+            "none",
             "low",
             "high",
             "xhigh"
           ]
         },
         {
-          "type": "budget_tokens",
-          "min": 0,
-          "max": 262144
+          "type": "budget_tokens"
         }
       ],
       "pricing": {
@@ -34301,6 +34374,66 @@
       }
     },
     {
+      "id": "stealth/tinsel-alpha",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796342400,
+      "owned_by": "stealth",
+      "name": "Tinsel Alpha",
+      "description": "Tinsel Alpha is a small model designed for high-volume, cost-sensitive tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow, let a reasoning model make the plan and use tinsel-alpha to carry out the individual steps. Prompts and outputs may be retained by the provider.",
+      "context_window": 1048576,
+      "max_tokens": 1048576,
+      "type": "language",
+      "zdr": "none",
+      "no_training": "none",
+      "tags": [
+        "file-input",
+        "reasoning",
+        "structured-output",
+        "tool-use",
+        "vision"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "max"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0",
+        "output": "0"
+      }
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "object": "model",
       "created": 1755815280,
@@ -39373,7 +39506,7 @@
       "pricing": {
         "input": "0.0000014",
         "output": "0.0000044",
-        "input_cache_read": "0.00000014",
+        "input_cache_read": "0.00000018",
         "varies_by_provider": true,
         "regional": {
           "au": {
@@ -39389,7 +39522,7 @@
           "us": {
             "input": "0.0000014",
             "output": "0.0000044",
-            "input_cache_read": "0.00000014"
+            "input_cache_read": "0.00000018"
           }
         }
       }
