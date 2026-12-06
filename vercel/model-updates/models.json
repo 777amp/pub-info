@@ -15199,6 +15199,9 @@
       "tags": [
         "structured-output"
       ],
+      "regions": [
+        "us"
+      ],
       "supported_specifications": [
         "v2",
         "v3",
@@ -15223,7 +15226,14 @@
       "pricing": {
         "input": "0.00000005",
         "output": "0.00000023",
-        "input_cache_read": "0.00000005"
+        "input_cache_read": "0.00000005",
+        "regional": {
+          "us": {
+            "input": "0.00000005",
+            "output": "0.00000023",
+            "input_cache_read": "0.00000005"
+          }
+        }
       }
     },
     {
@@ -15241,6 +15251,9 @@
       "no_training": "none",
       "tags": [
         "structured-output"
+      ],
+      "regions": [
+        "us"
       ],
       "supported_specifications": [
         "v2",
@@ -15266,7 +15279,14 @@
       "pricing": {
         "input": "0.00000003",
         "output": "0.00000015",
-        "input_cache_read": "0.00000003"
+        "input_cache_read": "0.00000003",
+        "regional": {
+          "us": {
+            "input": "0.00000003",
+            "output": "0.00000015",
+            "input_cache_read": "0.00000003"
+          }
+        }
       }
     },
     {
@@ -18226,6 +18246,9 @@
         "vision",
         "open-weights"
       ],
+      "regions": [
+        "us"
+      ],
       "supported_specifications": [
         "v2",
         "v3",
@@ -18268,7 +18291,14 @@
         "input": "0.00000015",
         "output": "0.0000006",
         "input_cache_read": "0.000000015",
-        "varies_by_provider": true
+        "varies_by_provider": true,
+        "regional": {
+          "us": {
+            "input": "0.0000001",
+            "output": "0.0000005",
+            "input_cache_read": "0.000000005"
+          }
+        }
       }
     },
     {
@@ -39460,7 +39490,8 @@
         "reasoning",
         "structured-output",
         "tool-use",
-        "vision"
+        "vision",
+        "explicit-caching"
       ],
       "regions": [
         "au",
