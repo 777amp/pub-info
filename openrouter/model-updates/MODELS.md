@@ -1,6 +1,6 @@
 # OpenRouter Models
 
-**65** listed · 🕒 **42** pending review · **407** hidden · [browse all on OpenRouter](https://openrouter.ai/models)
+**65** listed · 🕒 **42** pending review · **399** hidden · [browse all on OpenRouter](https://openrouter.ai/models)
 
 ⭐ allowlisted · <img src="../../shared/icons/pending.svg" width="16" height="{ICON_SIZE}" alt="pending" title="Needs review"> needs review · <img src="../../shared/icons/text.svg" width="16" height="16" alt="text" title="text"> text · <img src="../../shared/icons/image.svg" width="16" height="16" alt="image" title="image"> image · <img src="../../shared/icons/file.svg" width="16" height="16" alt="file" title="file"> file / pdf · <img src="../../shared/icons/audio.svg" width="16" height="16" alt="audio" title="audio"> audio · <img src="../../shared/icons/video.svg" width="16" height="16" alt="video" title="video"> video · prices are $ per 1M tokens (input → output)
 
