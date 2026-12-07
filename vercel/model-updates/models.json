@@ -16644,7 +16644,8 @@
       "pricing": {
         "input": "0.0000001",
         "output": "0.0000005",
-        "input_cache_read": "0.000000004"
+        "input_cache_read": "0.000000004",
+        "web_search": "2.5"
       }
     },
     {
@@ -16824,7 +16825,8 @@
       "pricing": {
         "input": "0.00000125",
         "output": "0.00000425",
-        "input_cache_read": "0.00000015"
+        "input_cache_read": "0.00000015",
+        "web_search": "2.5"
       }
     },
     {
@@ -16890,7 +16892,8 @@
       "pricing": {
         "input": "0.00000125",
         "output": "0.00000425",
-        "input_cache_read": "0.00000015"
+        "input_cache_read": "0.00000015",
+        "web_search": "2.5"
       }
     },
     {
@@ -16956,7 +16959,8 @@
       "pricing": {
         "input": "0.0000001",
         "output": "0.0000002",
-        "input_cache_read": "0.000000002"
+        "input_cache_read": "0.000000002",
+        "web_search": "2.5"
       }
     },
     {
@@ -17023,7 +17027,8 @@
       "pricing": {
         "input": "0.00000125",
         "output": "0.00000425",
-        "input_cache_read": "0.00000015"
+        "input_cache_read": "0.00000015",
+        "web_search": "2.5"
       }
     },
     {
@@ -17090,7 +17095,8 @@
       "pricing": {
         "input": "0.0000001",
         "output": "0.0000002",
-        "input_cache_read": "0.000000002"
+        "input_cache_read": "0.000000002",
+        "web_search": "2.5"
       }
     },
     {
@@ -17234,7 +17240,8 @@
       "pricing": {
         "input": "0.000004",
         "output": "0.00002",
-        "input_cache_read": "0.0000002"
+        "input_cache_read": "0.0000002",
+        "web_search": "2.5"
       }
     },
     {
@@ -34719,9 +34726,8 @@
         }
       ],
       "pricing": {
-        "input": "0.0000001",
-        "output": "0.0000005",
-        "input_cache_read": "0.00000001"
+        "input": "0",
+        "output": "0"
       }
     },
     {
