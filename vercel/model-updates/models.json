@@ -1259,7 +1259,6 @@
         "tool-use",
         "implicit-caching",
         "vision",
-        "structured-output",
         "open-weights"
       ],
       "supported_specifications": [
@@ -1283,9 +1282,7 @@
         "tools",
         "tool_choice",
         "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
+        "include_reasoning"
       ],
       "temperature": true,
       "reasoning_options": [
@@ -1368,9 +1365,9 @@
         }
       ],
       "pricing": {
-        "input": "0.00000006",
-        "output": "0.00000196",
-        "input_cache_read": "0.000000059",
+        "input": "0.0000005",
+        "output": "0.000003",
+        "input_cache_read": "0.0000001",
         "varies_by_provider": true
       }
     },
@@ -16599,7 +16596,8 @@
         "implicit-caching",
         "file-input",
         "vision",
-        "structured-output"
+        "structured-output",
+        "web-search"
       ],
       "supported_specifications": [
         "v2",
@@ -16781,7 +16779,8 @@
         "implicit-caching",
         "file-input",
         "vision",
-        "structured-output"
+        "structured-output",
+        "web-search"
       ],
       "supported_specifications": [
         "v2",
@@ -16848,7 +16847,8 @@
         "implicit-caching",
         "file-input",
         "vision",
-        "structured-output"
+        "structured-output",
+        "web-search"
       ],
       "supported_specifications": [
         "v2",
@@ -16915,7 +16915,8 @@
         "implicit-caching",
         "file-input",
         "vision",
-        "structured-output"
+        "structured-output",
+        "web-search"
       ],
       "supported_specifications": [
         "v2",
@@ -16982,7 +16983,8 @@
         "implicit-caching",
         "file-input",
         "vision",
-        "structured-output"
+        "structured-output",
+        "web-search"
       ],
       "supported_specifications": [
         "v2",
@@ -17050,7 +17052,8 @@
         "implicit-caching",
         "file-input",
         "vision",
-        "structured-output"
+        "structured-output",
+        "web-search"
       ],
       "supported_specifications": [
         "v2",
@@ -17195,7 +17198,8 @@
         "implicit-caching",
         "file-input",
         "vision",
-        "structured-output"
+        "structured-output",
+        "web-search"
       ],
       "supported_specifications": [
         "v2",
@@ -19612,9 +19616,9 @@
         "varies_by_provider": true,
         "regional": {
           "us": {
-            "input": "0.0000018",
-            "output": "0.000009",
-            "input_cache_read": "0.00000018"
+            "input": "0.000002",
+            "output": "0.00001",
+            "input_cache_read": "0.0000002"
           }
         }
       }
@@ -35209,8 +35213,7 @@
       "pricing": {
         "input": "0.000001",
         "output": "0.00000405",
-        "input_cache_read": "0.00000017",
-        "varies_by_provider": true
+        "input_cache_read": "0.00000017"
       }
     },
     {
@@ -39547,9 +39550,9 @@
         "varies_by_provider": true,
         "regional": {
           "au": {
-            "input": "0.0000021",
-            "output": "0.0000066",
-            "input_cache_read": "0.00000039"
+            "input": "0.00000154",
+            "output": "0.00000484",
+            "input_cache_read": "0.0000003"
           },
           "eu": {
             "input": "0.00000154",
