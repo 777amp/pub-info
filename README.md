@@ -16,9 +16,9 @@ Public notes, trackers, and small automations.
 <!-- OPENROUTER:START -->
 | Listed | 🕒 Pending review | Hidden |
 | :-: | :-: | :-: |
-| [**65**](openrouter/model-updates/MODELS.md) | **42** | **399** |
+| [**68**](openrouter/model-updates/MODELS.md) | **45** | **403** |
 
-Last sync 2026-12-07 UTC · [Browse all models on OpenRouter](https://openrouter.ai/models)
+Last sync 2026-12-08 UTC · [Browse all models on OpenRouter](https://openrouter.ai/models)
 <!-- OPENROUTER:END -->
 
 <!-- VERCEL:START -->
