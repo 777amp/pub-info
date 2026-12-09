@@ -12,10 +12,10 @@ Tools for accessing sports-related data, results, and statistics.
 - [lumifyai/lumify](https://github.com/lumifyai/lumify) ⭐ 17 [![lumifyai/lumify MCP server](https://glama.ai/mcp/servers/lumifyai/lumify/badges/score.svg)](https://glama.ai/mcp/servers/lumifyai/lumify) 📇 ☁️ - Sports intelligence: schedules, live scores, odds, betting splits and explainable bet confidence.
 
 
-- [futureweb/intervals-mcp-server](https://github.com/futureweb/intervals-mcp-server) ⭐ 15 [![futureweb/intervals-mcp-server MCP server](https://glama.ai/mcp/servers/futureweb/intervals-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/futureweb/intervals-mcp-server) 🐍 ☁️ 🍎 🪟 🐧 - Self-hosted Intervals.icu server: training analytics (plan vs. execution, load, intensity distribution, recovery, fueling, durability), all custom fields and streams, Garmin metrics via the Garmin Intervals Bridge; read-only by default, built-in OAuth for remote clients.
+
 - [cloudbet/sports-mcp-server](https://github.com/cloudbet/sports-mcp-server) ⭐ 14 🏎️ ☁️ - Sports data via the Cloudbet API: upcoming events, live odds, stake limits and market info across soccer, basketball, tennis, esports and more.
 - [dohyung1/x402-fpl-api](https://github.com/dohyung1/x402-fpl-api) ⭐ 11 [![dohyung1/x402-fpl-api MCP server](https://glama.ai/mcp/servers/dohyung1/x402-fpl-api/badges/score.svg)](https://glama.ai/mcp/servers/dohyung1/x402-fpl-api) 🐍 🏠 - Personalized Fantasy Premier League insights: captain picks, transfer suggestions, differentials, fixture outlook, price predictions and live points.
-- [seang1121/sports-betting-mcp](https://github.com/seang1121/sports-betting-mcp) ⭐ 6 [![sports-betting-mcp MCP server](https://glama.ai/mcp/servers/seang1121/sports-betting-mcp/badges/score.svg)](https://glama.ai/mcp/servers/seang1121/sports-betting-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Sports betting picks, odds, injuries and line movement for NBA, NHL, NCAAB and MLB, with visual bet slip cards showing edges.
+
 
 
 ---
