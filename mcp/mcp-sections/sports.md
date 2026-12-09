@@ -3,7 +3,7 @@
 Tools for accessing sports-related data, results, and statistics.
 
 
-- [googlarz/suunto-mcp](https://github.com/googlarz/suunto-mcp) ⭐ 42 [![googlarz/suunto-mcp MCP server](https://glama.ai/mcp/servers/googlarz/suunto-mcp/badges/score.svg)](https://glama.ai/mcp/servers/googlarz/suunto-mcp) 📇 ☁️ 🍎 🪟 🐧 - Suunto watch data via the Suunto API: workouts, time-series samples, FIT decoding, GPX export, 24/7 activity, sleep and recovery/HRV.
+
 - [lacausecrypto/mcp-sports-hub](https://github.com/lacausecrypto/mcp-sports-hub) ⭐ 42 [![lacausecrypto/mcp-sports-hub MCP server](https://glama.ai/mcp/servers/lacausecrypto/mcp-sports-hub/badges/score.svg)](https://glama.ai/mcp/servers/lacausecrypto/mcp-sports-hub) 📇 🏠 🍎 🪟 🐧 - Aggregated sports data: live scores, standings, player stats and betting odds for NFL, NBA, MLB, NHL, soccer, tennis, cricket, golf, MMA, F1 and esports.
 - [DanielTomaro13/sportsdata-mcp](https://github.com/DanielTomaro13/sportsdata-mcp) ⭐ 39 [![DanielTomaro13/sportsdata-mcp MCP server](https://glama.ai/mcp/servers/DanielTomaro13/sportsdata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DanielTomaro13/sportsdata-mcp) 🐍 🏠 🍎 🪟 🐧 - Live sports data and cross-book odds from bookmakers like Betfair, Pinnacle and FanDuel, league feeds, racing, and Kalshi and Polymarket prediction markets.
 - [arturogarrido/claudinho](https://github.com/arturogarrido/claudinho) ⭐ 38 [![arturogarrido/claudinho MCP server](https://glama.ai/mcp/servers/arturogarrido/claudinho/badges/score.svg)](https://glama.ai/mcp/servers/arturogarrido/claudinho) 📇 🏠 🍎 🪟 🐧 - Live scores, fixtures, standings and read-only prediction-market signals for the 2026 World Cup.
