@@ -13843,6 +13843,88 @@
       }
     },
     {
+      "id": "google/gemini-nano-banana-3",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796688000,
+      "owned_by": "google",
+      "name": "Gemini Nano Banana 3",
+      "description": "Gemini Nano Banana 3 generates and edits images from text and image prompts, with selectable thinking levels to trade latency for spatial reasoning and output sizes up to 4K.",
+      "context_window": 131072,
+      "max_tokens": 65536,
+      "type": "language",
+      "zdr": "some",
+      "no_training": "all",
+      "tags": [
+        "image-generation",
+        "reasoning",
+        "vision",
+        "web-search"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text",
+          "image"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "reasoning",
+        "include_reasoning"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.0000015",
+        "output": "0.0000075",
+        "input_cache_read": "0.00000015",
+        "image_dimension_quality_pricing": [
+          {
+            "size": "512",
+            "cost": "0.0336"
+          },
+          {
+            "size": "1K",
+            "cost": "0.0336"
+          },
+          {
+            "size": "2K",
+            "cost": "0.0504"
+          },
+          {
+            "size": "4K",
+            "cost": "0.1134"
+          },
+          {
+            "size": "default",
+            "cost": "0.0336"
+          }
+        ],
+        "web_search": "14",
+        "maps_search": "14"
+      }
+    },
+    {
       "id": "google/gemini-omni-1.2-flash",
       "object": "model",
       "created": 1755815280,
@@ -16643,6 +16725,74 @@
         "input": "0.0000001",
         "output": "0.0000005",
         "input_cache_read": "0.000000004",
+        "web_search": "2.5"
+      }
+    },
+    {
+      "id": "meta/muse-ember-1.1",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796688000,
+      "owned_by": "meta",
+      "name": "Muse Ember 1.1",
+      "description": "Muse Ember 1.1 is Meta's multimodal language model for conversational, reasoning, and agentic applications, succeeding Muse Ember 1.0. It supports text and image understanding, tool calling, structured outputs, and document input, with a 1,048,576-token context window and six reasoning levels from minimal to max. Implicit prompt caching supports reuse of shared input across requests.",
+      "context_window": 1048576,
+      "max_tokens": 1048576,
+      "type": "language",
+      "zdr": "all",
+      "no_training": "all",
+      "tags": [
+        "reasoning",
+        "tool-use",
+        "implicit-caching",
+        "file-input",
+        "vision",
+        "structured-output",
+        "web-search"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0",
+        "output": "0",
         "web_search": "2.5"
       }
     },
@@ -34415,66 +34565,6 @@
       }
     },
     {
-      "id": "stealth/tinsel-alpha",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1796342400,
-      "owned_by": "stealth",
-      "name": "Tinsel Alpha",
-      "description": "Tinsel Alpha is a small model designed for high-volume, cost-sensitive tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow, let a reasoning model make the plan and use tinsel-alpha to carry out the individual steps. Prompts and outputs may be retained by the provider.",
-      "context_window": 1048576,
-      "max_tokens": 1048576,
-      "type": "language",
-      "zdr": "none",
-      "no_training": "none",
-      "tags": [
-        "file-input",
-        "reasoning",
-        "structured-output",
-        "tool-use",
-        "vision"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "max"
-          ]
-        }
-      ],
-      "pricing": {
-        "input": "0",
-        "output": "0"
-      }
-    },
-    {
       "id": "stepfun/step-3.7-flash",
       "object": "model",
       "created": 1755815280,
@@ -35156,8 +35246,8 @@
       "context_window": 256000,
       "max_tokens": 256000,
       "type": "language",
-      "zdr": "some",
-      "no_training": "some",
+      "zdr": "none",
+      "no_training": "none",
       "tags": [
         "reasoning",
         "tool-use",
