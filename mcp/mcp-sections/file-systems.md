@@ -4,7 +4,7 @@ Provides direct access to local file systems with configurable permissions. Enab
 
 - [microsoft/markitdown](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) ⭐ 199k 🎖️ 🐍 🏠 - Convert many file formats, local or remote, to Markdown for LLMs using MarkItDown.
 - [modelcontextprotocol/server-filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) ⭐ 92.3k 📇 🏠 - Direct local file system access.
-- [mickaelkerjean/filestash](https://github.com/mickael-kerjean/filestash/tree/master/server/plugin/plg_handler_mcp) ⭐ 14.9k 🏎️ ☁️ - Remote storage access: SFTP, S3, FTP, SMB, NFS, WebDAV, Git, FTPS, Google Cloud, Azure Blob, SharePoint and more.
+- [mickaelkerjean/filestash](https://github.com/mickael-kerjean/filestash) ⭐ 14.9k 🏎️ ☁️ - Remote storage access: SFTP, S3, FTP, SMB, NFS, WebDAV, Git, FTPS, Google Cloud, Azure Blob, SharePoint and more.
 - [mark3labs/mcp-filesystem-server](https://github.com/mark3labs/mcp-filesystem-server) ⭐ 699 🏎️ 🏠 - Local file system access.
 - [mamertofabian/mcp-everything-search](https://github.com/mamertofabian/mcp-everything-search) ⭐ 371 🐍 🏠 🪟 - Windows file search using the Everything SDK.
 - [cyberchitta/llm-context.py](https://github.com/cyberchitta/llm-context.py) ⭐ 308 🐍 🏠 - Share code context with LLMs via MCP or the clipboard.
