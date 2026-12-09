@@ -10,7 +10,7 @@ Tools for accessing sports-related data, results, and statistics.
 
 
 - [lumifyai/lumify](https://github.com/lumifyai/lumify) ⭐ 17 [![lumifyai/lumify MCP server](https://glama.ai/mcp/servers/lumifyai/lumify/badges/score.svg)](https://glama.ai/mcp/servers/lumifyai/lumify) 📇 ☁️ - Sports intelligence: schedules, live scores, odds, betting splits and explainable bet confidence.
-- [Backspace-me/sportscore-mcp](https://github.com/Backspace-me/sportscore-mcp) ⭐ 15 [![Backspace-me/sportscore-mcp MCP server](https://glama.ai/mcp/servers/Backspace-me/sportscore-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Backspace-me/sportscore-mcp) 📇 ☁️ 🍎 🪟 🐧 - Live scores, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis.
+
 
 - [futureweb/intervals-mcp-server](https://github.com/futureweb/intervals-mcp-server) ⭐ 15 [![futureweb/intervals-mcp-server MCP server](https://glama.ai/mcp/servers/futureweb/intervals-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/futureweb/intervals-mcp-server) 🐍 ☁️ 🍎 🪟 🐧 - Self-hosted Intervals.icu server: training analytics (plan vs. execution, load, intensity distribution, recovery, fueling, durability), all custom fields and streams, Garmin metrics via the Garmin Intervals Bridge; read-only by default, built-in OAuth for remote clients.
 - [cloudbet/sports-mcp-server](https://github.com/cloudbet/sports-mcp-server) ⭐ 14 🏎️ ☁️ - Sports data via the Cloudbet API: upcoming events, live odds, stake limits and market info across soccer, basketball, tennis, esports and more.
