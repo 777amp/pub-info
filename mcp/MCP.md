@@ -83,7 +83,6 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 > We now have a [web-based directory](https://glama.ai/mcp/servers) that is synced with the repository.
 
 * 🔗 - [Aggregators](mcp-sections/aggregators.md)
-* 🚀 - [Aerospace & Astrodynamics](mcp-sections/aerospace-astrodynamics.md)
 * ♿ - [Accessibility](mcp-sections/accessibility.md)
 * 🎨 - [Art & Culture](mcp-sections/art-culture.md)
 * 📐 - [Architecture & Design](mcp-sections/architecture-design.md)
