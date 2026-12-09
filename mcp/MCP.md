@@ -93,7 +93,6 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🤖 - [Coding Agents](mcp-sections/coding-agents.md)
 * 🖥️ - [Command Line](mcp-sections/command-line.md)
 * 💬 - [Communication](mcp-sections/communication.md)
-* 🗣️ - [Conversational AI](mcp-sections/conversational-ai.md)
 * 🔑 - [Cryptography](mcp-sections/cryptography.md)
 * 👤 - [Customer Data Platforms](mcp-sections/customer-data-platforms.md)
 * 🗄️ - [Databases](mcp-sections/databases.md)
