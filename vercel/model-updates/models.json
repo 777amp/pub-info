@@ -14539,6 +14539,88 @@
       }
     },
     {
+      "id": "google/gemini-transcribe-1",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796860800,
+      "owned_by": "google",
+      "name": "Gemini Transcribe 1",
+      "description": "Gemini Transcribe 1 is Google's speech-to-text model for pre-recorded audio up to 8 hours long. It returns word-level timestamps, separates up to 8 speakers, accepts a custom vocabulary of up to 1,000 terms, and transcribes 93 languages.",
+      "type": "transcription",
+      "zdr": "none",
+      "no_training": "all",
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.00000125",
+        "output": "0.0000075",
+        "audio_input_token_cost": "0.00000125"
+      }
+    },
+    {
+      "id": "google/gemini-transcribe-live-1",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796860800,
+      "owned_by": "google",
+      "name": "Gemini Transcribe Live 1",
+      "description": "Gemini Transcribe Live 1 is Google's low-latency streaming speech-to-text model on the Live API. It transcribes 8 kHz and 16 kHz PCM audio in real time over a WebSocket session, accepts a custom vocabulary of up to 1,000 terms, and supports 88 languages.",
+      "type": "transcription",
+      "zdr": "none",
+      "no_training": "all",
+      "tags": [
+        "websocket-transcription"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.0000000001",
+        "transcription_duration_cost_per_second": "0.0001067"
+      }
+    },
+    {
       "id": "google/gemma-4-26b-a4b-it",
       "object": "model",
       "created": 1755815280,
