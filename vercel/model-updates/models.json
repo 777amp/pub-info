@@ -3454,6 +3454,7 @@
         "output": "0.000003",
         "input_cache_read": "0.00000003",
         "input_cache_write": "0.00000125",
+        "web_search": "12",
         "varies_by_provider": true,
         "regional": {
           "us": {
@@ -17252,6 +17253,48 @@
       }
     },
     {
+      "id": "meta/llama-guard-4-12b",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1745884800,
+      "owned_by": "meta",
+      "name": "Llama Guard 4 12B",
+      "description": "Llama Guard 4 is Meta's 12-billion-parameter multimodal safety classifier, pruned from Llama 4 Scout and fine-tuned to classify prompts and model responses, including ones that contain images. It answers safe or unsafe and lists the content categories a message violates. Served by DeepInfra.",
+      "context_window": 163840,
+      "max_tokens": 163840,
+      "type": "language",
+      "zdr": "none",
+      "no_training": "all",
+      "tags": [
+        "vision",
+        "open-weights"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop"
+      ],
+      "temperature": true,
+      "pricing": {
+        "input": "0.00000018",
+        "output": "0.00000018"
+      }
+    },
+    {
       "id": "meta/muse-ember",
       "object": "model",
       "created": 1755815280,
@@ -21884,8 +21927,7 @@
         "tool-use",
         "vision",
         "web-search",
-        "structured-output",
-        "fast"
+        "structured-output"
       ],
       "supported_specifications": [
         "v2",
@@ -21928,157 +21970,8 @@
       "pricing": {
         "input": "0.00000125",
         "output": "0.00001",
-        "input_cache_read": "0.000000125",
-        "web_search": "10",
-        "service_tiers": {
-          "priority": {
-            "input": "0.0000025",
-            "output": "0.00002",
-            "input_cache_read": "0.00000025"
-          },
-          "flex": {
-            "input": "0.000000625",
-            "output": "0.000005",
-            "input_cache_read": "0.0000000625"
-          }
-        },
-        "varies_by_provider": true,
-        "fast": {
-          "input": "0.0000025",
-          "output": "0.00002",
-          "input_cache_read": "0.00000025"
-        }
-      }
-    },
-    {
-      "id": "openai/gpt-5-fast",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1754524800,
-      "owned_by": "openai",
-      "name": "GPT-5 (Fast)",
-      "description": "GPT-5 is OpenAI's flagship language model that excels at complex reasoning, broad real-world knowledge, code-intensive, and multi-step agentic tasks.",
-      "context_window": 400000,
-      "max_tokens": 128000,
-      "type": "language",
-      "zdr": "all",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "implicit-caching",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "web-search",
-        "structured-output",
-        "fast"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": false,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-09-30",
-      "pricing": {
-        "input": "0.0000025",
-        "output": "0.00002",
-        "input_cache_read": "0.00000025",
-        "web_search": "10"
-      }
-    },
-    {
-      "id": "openai/gpt-5-batch",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1754524800,
-      "owned_by": "openai",
-      "name": "GPT-5 (Batch)",
-      "description": "GPT-5 is OpenAI's flagship language model that excels at complex reasoning, broad real-world knowledge, code-intensive, and multi-step agentic tasks.",
-      "context_window": 400000,
-      "max_tokens": 128000,
-      "type": "language",
-      "zdr": "none",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "implicit-caching",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "structured-output"
-      ],
-      "supported_specifications": [
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": false,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-09-30",
-      "pricing": {
-        "input": "0.000000625",
-        "output": "0.000005",
-        "input_cache_read": "0.0000000625"
+        "input_cache_read": "0.00000013",
+        "web_search": "14"
       }
     },
     {
@@ -22167,8 +22060,7 @@
         "tool-use",
         "vision",
         "web-search",
-        "structured-output",
-        "fast"
+        "structured-output"
       ],
       "supported_specifications": [
         "v2",
@@ -22211,157 +22103,8 @@
       "pricing": {
         "input": "0.00000025",
         "output": "0.000002",
-        "input_cache_read": "0.000000025",
-        "web_search": "10",
-        "service_tiers": {
-          "priority": {
-            "input": "0.00000045",
-            "output": "0.0000036",
-            "input_cache_read": "0.000000045"
-          },
-          "flex": {
-            "input": "0.000000125",
-            "output": "0.000001",
-            "input_cache_read": "0.0000000125"
-          }
-        },
-        "varies_by_provider": true,
-        "fast": {
-          "input": "0.00000045",
-          "output": "0.0000036",
-          "input_cache_read": "0.000000045"
-        }
-      }
-    },
-    {
-      "id": "openai/gpt-5-mini-fast",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1754524800,
-      "owned_by": "openai",
-      "name": "GPT-5 mini (Fast)",
-      "description": "GPT-5 mini is a cost optimized model that excels at reasoning/chat tasks. It offers an optimal balance between speed, cost, and capability.",
-      "context_window": 400000,
-      "max_tokens": 128000,
-      "type": "language",
-      "zdr": "all",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "implicit-caching",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "web-search",
-        "structured-output",
-        "fast"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": false,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-05-31",
-      "pricing": {
-        "input": "0.00000045",
-        "output": "0.0000036",
-        "input_cache_read": "0.000000045",
-        "web_search": "10"
-      }
-    },
-    {
-      "id": "openai/gpt-5-mini-batch",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1754524800,
-      "owned_by": "openai",
-      "name": "GPT-5 mini (Batch)",
-      "description": "GPT-5 mini is a cost optimized model that excels at reasoning/chat tasks. It offers an optimal balance between speed, cost, and capability.",
-      "context_window": 400000,
-      "max_tokens": 128000,
-      "type": "language",
-      "zdr": "none",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "implicit-caching",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "structured-output"
-      ],
-      "supported_specifications": [
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": false,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-05-31",
-      "pricing": {
-        "input": "0.000000125",
-        "output": "0.000001",
-        "input_cache_read": "0.0000000125"
+        "input_cache_read": "0.00000003",
+        "web_search": "14"
       }
     },
     {
@@ -22427,195 +22170,8 @@
       "pricing": {
         "input": "0.00000005",
         "output": "0.0000004",
-        "input_cache_read": "0.000000005",
-        "web_search": "10",
-        "service_tiers": {
-          "flex": {
-            "input": "0.000000025",
-            "output": "0.0000002",
-            "input_cache_read": "0.0000000025"
-          }
-        },
-        "varies_by_provider": true
-      }
-    },
-    {
-      "id": "openai/gpt-5-nano-batch",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1754524800,
-      "owned_by": "openai",
-      "name": "GPT-5 nano (Batch)",
-      "description": "GPT-5 nano is a high throughput model that excels at simple instruction or classification tasks.",
-      "context_window": 400000,
-      "max_tokens": 128000,
-      "type": "language",
-      "zdr": "none",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "implicit-caching",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "structured-output"
-      ],
-      "supported_specifications": [
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": false,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-05-31",
-      "pricing": {
-        "input": "0.000000025",
-        "output": "0.0000002",
-        "input_cache_read": "0.0000000025"
-      }
-    },
-    {
-      "id": "openai/gpt-5-pro",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1759708800,
-      "owned_by": "openai",
-      "name": "GPT-5 pro",
-      "description": "GPT-5 pro uses more compute to think harder and provide consistently better answers. Since GPT-5 pro is designed to tackle tough problems, some requests may take several minutes to finish.",
-      "context_window": 400000,
-      "max_tokens": 272000,
-      "type": "language",
-      "zdr": "all",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "web-search"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning"
-      ],
-      "temperature": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-09-30",
-      "pricing": {
-        "input": "0.000015",
-        "output": "0.00012",
-        "web_search": "10"
-      }
-    },
-    {
-      "id": "openai/gpt-5-pro-batch",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1759708800,
-      "owned_by": "openai",
-      "name": "GPT-5 pro (Batch)",
-      "description": "GPT-5 pro uses more compute to think harder and provide consistently better answers. Since GPT-5 pro is designed to tackle tough problems, some requests may take several minutes to finish.",
-      "context_window": 400000,
-      "max_tokens": 272000,
-      "type": "language",
-      "zdr": "none",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "reasoning",
-        "tool-use",
-        "vision"
-      ],
-      "supported_specifications": [
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning"
-      ],
-      "temperature": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-09-30",
-      "pricing": {
-        "input": "0.0000075",
-        "output": "0.00006"
+        "input_cache_read": "0.00000001",
+        "web_search": "14"
       }
     },
     {
@@ -32021,6 +31577,611 @@
       }
     },
     {
+      "id": "openai/gpt-6.3-astra",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796947200,
+      "owned_by": "openai",
+      "name": "GPT-6.3 Astra",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research. It can follow a project's conventions, check its work, and try a different approach when a check fails. It accepts text and images, generates text, and supports a 1,050,000-token context window with up to 128,000 output tokens, along with structured outputs, prompt caching, and Responses API tools such as web search.",
+      "context_window": 1050000,
+      "max_tokens": 128000,
+      "type": "language",
+      "zdr": "some",
+      "no_training": "all",
+      "tags": [
+        "explicit-caching",
+        "file-input",
+        "implicit-caching",
+        "reasoning",
+        "structured-output",
+        "tool-use",
+        "vision",
+        "web-search",
+        "fast"
+      ],
+      "regions": [
+        "eu",
+        "us"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.000008",
+        "input_tiers": [
+          {
+            "cost": "0.000008",
+            "min": 0,
+            "max": 272001
+          },
+          {
+            "cost": "0.000016",
+            "min": 272001
+          }
+        ],
+        "output": "0.00004",
+        "output_tiers": [
+          {
+            "cost": "0.00004",
+            "min": 0,
+            "max": 272001
+          },
+          {
+            "cost": "0.00006",
+            "min": 272001
+          }
+        ],
+        "input_cache_read": "0.0000004",
+        "input_cache_read_tiers": [
+          {
+            "cost": "0.0000004",
+            "min": 0,
+            "max": 272001
+          },
+          {
+            "cost": "0.0000008",
+            "min": 272001
+          }
+        ],
+        "input_cache_write": "0.00001",
+        "input_cache_write_tiers": [
+          {
+            "cost": "0.00001",
+            "min": 0,
+            "max": 272001
+          },
+          {
+            "cost": "0.00002",
+            "min": 272001
+          }
+        ],
+        "web_search": "10",
+        "service_tiers": {
+          "priority": {
+            "input": "0.000016",
+            "output": "0.00008",
+            "input_cache_read": "0.0000008",
+            "long_context": {
+              "threshold": 272001,
+              "input": "0.000032",
+              "output": "0.00012",
+              "input_cache_read": "0.0000016"
+            }
+          }
+        },
+        "fast": {
+          "input": "0.000016",
+          "input_tiers": [
+            {
+              "cost": "0.000016",
+              "min": 0,
+              "max": 272001
+            },
+            {
+              "cost": "0.000032",
+              "min": 272001
+            }
+          ],
+          "output": "0.00008",
+          "output_tiers": [
+            {
+              "cost": "0.00008",
+              "min": 0,
+              "max": 272001
+            },
+            {
+              "cost": "0.00012",
+              "min": 272001
+            }
+          ],
+          "input_cache_read": "0.0000008",
+          "input_cache_read_tiers": [
+            {
+              "cost": "0.0000008",
+              "min": 0,
+              "max": 272001
+            },
+            {
+              "cost": "0.0000016",
+              "min": 272001
+            }
+          ],
+          "input_cache_write": "0.00002",
+          "input_cache_write_tiers": [
+            {
+              "cost": "0.00002",
+              "min": 0,
+              "max": 272001
+            },
+            {
+              "cost": "0.00004",
+              "min": 272001
+            }
+          ]
+        },
+        "regional": {
+          "eu": {
+            "input": "0.0000088",
+            "input_tiers": [
+              {
+                "cost": "0.0000088",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.0000176",
+                "min": 272001
+              }
+            ],
+            "output": "0.000044",
+            "output_tiers": [
+              {
+                "cost": "0.000044",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.000066",
+                "min": 272001
+              }
+            ],
+            "input_cache_read": "0.00000044",
+            "input_cache_read_tiers": [
+              {
+                "cost": "0.00000044",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.00000088",
+                "min": 272001
+              }
+            ],
+            "input_cache_write": "0.000011",
+            "input_cache_write_tiers": [
+              {
+                "cost": "0.000011",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.000022",
+                "min": 272001
+              }
+            ],
+            "fast": {
+              "input": "0.0000176",
+              "input_tiers": [
+                {
+                  "cost": "0.0000176",
+                  "min": 0,
+                  "max": 272001
+                },
+                {
+                  "cost": "0.0000352",
+                  "min": 272001
+                }
+              ],
+              "output": "0.000088",
+              "output_tiers": [
+                {
+                  "cost": "0.000088",
+                  "min": 0,
+                  "max": 272001
+                },
+                {
+                  "cost": "0.000132",
+                  "min": 272001
+                }
+              ],
+              "input_cache_read": "0.00000088",
+              "input_cache_read_tiers": [
+                {
+                  "cost": "0.00000088",
+                  "min": 0,
+                  "max": 272001
+                },
+                {
+                  "cost": "0.00000176",
+                  "min": 272001
+                }
+              ],
+              "input_cache_write": "0.000022",
+              "input_cache_write_tiers": [
+                {
+                  "cost": "0.000022",
+                  "min": 0,
+                  "max": 272001
+                },
+                {
+                  "cost": "0.000044",
+                  "min": 272001
+                }
+              ]
+            }
+          },
+          "us": {
+            "input": "0.0000088",
+            "input_tiers": [
+              {
+                "cost": "0.0000088",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.0000176",
+                "min": 272001
+              }
+            ],
+            "output": "0.000044",
+            "output_tiers": [
+              {
+                "cost": "0.000044",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.000066",
+                "min": 272001
+              }
+            ],
+            "input_cache_read": "0.00000044",
+            "input_cache_read_tiers": [
+              {
+                "cost": "0.00000044",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.00000088",
+                "min": 272001
+              }
+            ],
+            "input_cache_write": "0.000011",
+            "input_cache_write_tiers": [
+              {
+                "cost": "0.000011",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.000022",
+                "min": 272001
+              }
+            ],
+            "fast": {
+              "input": "0.0000176",
+              "input_tiers": [
+                {
+                  "cost": "0.0000176",
+                  "min": 0,
+                  "max": 272001
+                },
+                {
+                  "cost": "0.0000352",
+                  "min": 272001
+                }
+              ],
+              "output": "0.000088",
+              "output_tiers": [
+                {
+                  "cost": "0.000088",
+                  "min": 0,
+                  "max": 272001
+                },
+                {
+                  "cost": "0.000132",
+                  "min": 272001
+                }
+              ],
+              "input_cache_read": "0.00000088",
+              "input_cache_read_tiers": [
+                {
+                  "cost": "0.00000088",
+                  "min": 0,
+                  "max": 272001
+                },
+                {
+                  "cost": "0.00000176",
+                  "min": 272001
+                }
+              ],
+              "input_cache_write": "0.000022",
+              "input_cache_write_tiers": [
+                {
+                  "cost": "0.000022",
+                  "min": 0,
+                  "max": 272001
+                },
+                {
+                  "cost": "0.000044",
+                  "min": 272001
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-6.3-astra-fast",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796947200,
+      "owned_by": "openai",
+      "name": "GPT-6.3 Astra (Fast)",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research. It can follow a project's conventions, check its work, and try a different approach when a check fails. It accepts text and images, generates text, and supports a 1,050,000-token context window with up to 128,000 output tokens, along with structured outputs, prompt caching, and Responses API tools such as web search.",
+      "context_window": 1050000,
+      "max_tokens": 128000,
+      "type": "language",
+      "zdr": "some",
+      "no_training": "all",
+      "tags": [
+        "explicit-caching",
+        "file-input",
+        "implicit-caching",
+        "reasoning",
+        "structured-output",
+        "tool-use",
+        "vision",
+        "web-search",
+        "fast"
+      ],
+      "regions": [
+        "eu",
+        "us"
+      ],
+      "supported_specifications": [
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "stop",
+        "tools",
+        "tool_choice",
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs"
+      ],
+      "temperature": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "pricing": {
+        "input": "0.000016",
+        "input_tiers": [
+          {
+            "cost": "0.000016",
+            "min": 0,
+            "max": 272001
+          },
+          {
+            "cost": "0.000032",
+            "min": 272001
+          }
+        ],
+        "output": "0.00008",
+        "output_tiers": [
+          {
+            "cost": "0.00008",
+            "min": 0,
+            "max": 272001
+          },
+          {
+            "cost": "0.00012",
+            "min": 272001
+          }
+        ],
+        "input_cache_read": "0.0000008",
+        "input_cache_read_tiers": [
+          {
+            "cost": "0.0000008",
+            "min": 0,
+            "max": 272001
+          },
+          {
+            "cost": "0.0000016",
+            "min": 272001
+          }
+        ],
+        "input_cache_write": "0.00002",
+        "input_cache_write_tiers": [
+          {
+            "cost": "0.00002",
+            "min": 0,
+            "max": 272001
+          },
+          {
+            "cost": "0.00004",
+            "min": 272001
+          }
+        ],
+        "web_search": "10",
+        "regional": {
+          "eu": {
+            "input": "0.0000176",
+            "input_tiers": [
+              {
+                "cost": "0.0000176",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.0000352",
+                "min": 272001
+              }
+            ],
+            "output": "0.000088",
+            "output_tiers": [
+              {
+                "cost": "0.000088",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.000132",
+                "min": 272001
+              }
+            ],
+            "input_cache_read": "0.00000088",
+            "input_cache_read_tiers": [
+              {
+                "cost": "0.00000088",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.00000176",
+                "min": 272001
+              }
+            ],
+            "input_cache_write": "0.000022",
+            "input_cache_write_tiers": [
+              {
+                "cost": "0.000022",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.000044",
+                "min": 272001
+              }
+            ]
+          },
+          "us": {
+            "input": "0.0000176",
+            "input_tiers": [
+              {
+                "cost": "0.0000176",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.0000352",
+                "min": 272001
+              }
+            ],
+            "output": "0.000088",
+            "output_tiers": [
+              {
+                "cost": "0.000088",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.000132",
+                "min": 272001
+              }
+            ],
+            "input_cache_read": "0.00000088",
+            "input_cache_read_tiers": [
+              {
+                "cost": "0.00000088",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.00000176",
+                "min": 272001
+              }
+            ],
+            "input_cache_write": "0.000022",
+            "input_cache_write_tiers": [
+              {
+                "cost": "0.000022",
+                "min": 0,
+                "max": 272001
+              },
+              {
+                "cost": "0.000044",
+                "min": 272001
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "id": "openai/gpt-image-2",
       "object": "model",
       "created": 1755815280,
@@ -32913,157 +33074,6 @@
       }
     },
     {
-      "id": "openai/o3",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1744761600,
-      "owned_by": "openai",
-      "name": "o3",
-      "description": "OpenAI's o3 is their most powerful reasoning model, setting new state-of-the-art benchmarks in coding, math, science, and visual perception. It excels at complex queries requiring multi-faceted analysis, with particular strength in analyzing images, charts, and graphics.",
-      "context_window": 200000,
-      "max_tokens": 100000,
-      "type": "language",
-      "zdr": "all",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "implicit-caching",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "web-search",
-        "fast",
-        "structured-output"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": false,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-06-01",
-      "pricing": {
-        "input": "0.000002",
-        "output": "0.000008",
-        "input_cache_read": "0.0000005",
-        "web_search": "10",
-        "service_tiers": {
-          "priority": {
-            "input": "0.0000035",
-            "output": "0.000014",
-            "input_cache_read": "0.000000875"
-          },
-          "flex": {
-            "input": "0.000001",
-            "output": "0.000004",
-            "input_cache_read": "0.00000025"
-          }
-        },
-        "fast": {
-          "input": "0.0000035",
-          "output": "0.000014",
-          "input_cache_read": "0.000000875"
-        }
-      }
-    },
-    {
-      "id": "openai/o3-fast",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1744761600,
-      "owned_by": "openai",
-      "name": "o3 (Fast)",
-      "description": "OpenAI's o3 is their most powerful reasoning model, setting new state-of-the-art benchmarks in coding, math, science, and visual perception. It excels at complex queries requiring multi-faceted analysis, with particular strength in analyzing images, charts, and graphics.",
-      "context_window": 200000,
-      "max_tokens": 100000,
-      "type": "language",
-      "zdr": "all",
-      "no_training": "all",
-      "tags": [
-        "file-input",
-        "implicit-caching",
-        "reasoning",
-        "tool-use",
-        "vision",
-        "web-search",
-        "fast",
-        "structured-output"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": false,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-06-01",
-      "pricing": {
-        "input": "0.0000035",
-        "output": "0.000014",
-        "input_cache_read": "0.000000875",
-        "web_search": "10"
-      }
-    },
-    {
       "id": "openai/o3-mini",
       "object": "model",
       "created": 1755815280,
@@ -33123,71 +33133,6 @@
         "output": "0.0000044",
         "input_cache_read": "0.00000055",
         "web_search": "14"
-      }
-    },
-    {
-      "id": "openai/o3-pro",
-      "object": "model",
-      "created": 1755815280,
-      "released": 1749513600,
-      "owned_by": "openai",
-      "name": "o3 Pro",
-      "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently better answers.",
-      "context_window": 200000,
-      "max_tokens": 100000,
-      "type": "language",
-      "zdr": "all",
-      "no_training": "all",
-      "tags": [
-        "reasoning",
-        "vision",
-        "file-input",
-        "tool-use",
-        "web-search",
-        "structured-output"
-      ],
-      "supported_specifications": [
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "stop",
-        "tools",
-        "tool_choice",
-        "reasoning",
-        "include_reasoning",
-        "response_format",
-        "structured_outputs"
-      ],
-      "temperature": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "knowledge": "2024-06-01",
-      "pricing": {
-        "input": "0.00002",
-        "output": "0.00008",
-        "web_search": "10"
       }
     },
     {
@@ -33605,23 +33550,14 @@
         }
       ],
       "pricing": {
-        "input": "0.000000125",
+        "input": "0.00000007",
         "output": "0.0000005",
-        "input_cache_read": "0.000000015",
-        "peak_pricing": {
-          "multiplier": 2,
-          "windows": [
-            {
-              "start_minute_utc": 540,
-              "end_minute_utc": 90
-            }
-          ]
-        },
+        "input_cache_read": "0.00000003",
         "regional": {
           "us": {
-            "input": "0.000000125",
+            "input": "0.00000007",
             "output": "0.0000005",
-            "input_cache_read": "0.000000015"
+            "input_cache_read": "0.00000003"
           }
         }
       }
@@ -35118,7 +35054,6 @@
         "implicit-caching"
       ],
       "supported_specifications": [
-        "v2",
         "v3",
         "v4"
       ],
