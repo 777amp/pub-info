@@ -6922,6 +6922,34 @@
       }
     },
     {
+      "id": "assemblyai/tts-1.1",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1796774400,
+      "owned_by": "assemblyai",
+      "name": "TTS-1.1",
+      "description": "AssemblyAI's text-to-speech model for voice agents. Generates natural speech in 25 languages from a library of thousands of voices, and watermarks every clip it produces.",
+      "type": "speech",
+      "zdr": "none",
+      "no_training": "none",
+      "supported_specifications": [
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "pricing": {
+        "input": "0.000015",
+        "speech_input_character_cost": "0.000015"
+      }
+    },
+    {
       "id": "assemblyai/universal-2",
       "object": "model",
       "created": 1755815280,
@@ -16021,6 +16049,90 @@
       "pricing": {
         "input": "0.0000015",
         "output": "0.0000035"
+      }
+    },
+    {
+      "id": "inworld/inworld-stt-1",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1797033600,
+      "owned_by": "inworld",
+      "name": "STT-1",
+      "description": "Inworld's speech-to-text model for multilingual transcription with word-level timestamps.",
+      "type": "transcription",
+      "zdr": "none",
+      "no_training": "none",
+      "supported_specifications": [
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "input": "0",
+        "transcription_duration_cost_per_second": "0.0000416666"
+      }
+    },
+    {
+      "id": "inworld/inworld-tts-2",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1797033600,
+      "owned_by": "inworld",
+      "name": "TTS-2",
+      "description": "Inworld's flagship text-to-speech model, with inline steering, delivery modes and timestamps.",
+      "type": "speech",
+      "zdr": "none",
+      "no_training": "none",
+      "supported_specifications": [
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "pricing": {
+        "input": "0.000025",
+        "speech_input_character_cost": "0.000025"
+      }
+    },
+    {
+      "id": "inworld/inworld-tts-2-flash",
+      "object": "model",
+      "created": 1755815280,
+      "released": 1797033600,
+      "owned_by": "inworld",
+      "name": "TTS-2 Flash",
+      "description": "Inworld's fastest and most cost-efficient text-to-speech model.",
+      "type": "speech",
+      "zdr": "none",
+      "no_training": "none",
+      "supported_specifications": [
+        "v3",
+        "v4"
+      ],
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "pricing": {
+        "input": "0.000015",
+        "speech_input_character_cost": "0.000015"
       }
     },
     {
