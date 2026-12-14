@@ -26,5 +26,5 @@ Last sync 2026-12-14 UTC · [Browse all models on OpenRouter](https://openrouter
 | :-: | :-: | :-: |
 | [**534**](vercel/model-updates/MODELS.md) | **534** | **0** |
 
-Last sync 2026-12-13 UTC · [Browse all models on Vercel AI Gateway](https://vercel.com/ai-gateway/models)
+Last sync 2026-12-14 UTC · [Browse all models on Vercel AI Gateway](https://vercel.com/ai-gateway/models)
 <!-- VERCEL:END -->

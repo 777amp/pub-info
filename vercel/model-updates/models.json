@@ -35459,8 +35459,9 @@
         }
       ],
       "pricing": {
-        "input": "0",
-        "output": "0"
+        "input": "0.0000001",
+        "output": "0.0000005",
+        "input_cache_read": "0.00000001"
       }
     },
     {
