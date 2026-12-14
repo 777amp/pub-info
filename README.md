@@ -16,15 +16,15 @@ Public notes, trackers, and small automations.
 <!-- OPENROUTER:START -->
 | Listed | 🕒 Pending review | Hidden |
 | :-: | :-: | :-: |
-| [**47**](openrouter/model-updates/MODELS.md) | **24** | **429** |
+| [**71**](openrouter/model-updates/MODELS.md) | **49** | **397** |
 
-Last sync 2026-11-28 UTC · [Browse all models on OpenRouter](https://openrouter.ai/models)
+Last sync 2026-12-14 UTC · [Browse all models on OpenRouter](https://openrouter.ai/models)
 <!-- OPENROUTER:END -->
 
 <!-- VERCEL:START -->
 | Listed | 🕒 Pending review | Hidden |
 | :-: | :-: | :-: |
-| [**519**](vercel/model-updates/MODELS.md) | **519** | **0** |
+| [**534**](vercel/model-updates/MODELS.md) | **534** | **0** |
 
-Last sync 2026-11-27 UTC · [Browse all models on Vercel AI Gateway](https://vercel.com/ai-gateway/models)
+Last sync 2026-12-14 UTC · [Browse all models on Vercel AI Gateway](https://vercel.com/ai-gateway/models)
 <!-- VERCEL:END -->
