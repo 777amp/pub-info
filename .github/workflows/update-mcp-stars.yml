@@ -1,4 +1,5 @@
 name: Update MCP Stars
+run-name: Update MCP stars (${{ inputs.ref }})
 
 on:
   workflow_dispatch:
@@ -18,16 +19,17 @@ concurrency:
 
 jobs:
   update-stars:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ inputs.ref || github.ref_name }}
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
