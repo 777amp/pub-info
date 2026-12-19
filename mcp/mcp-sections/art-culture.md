@@ -1,8 +1,7 @@
 ### 🎨 <a name="art-and-culture"></a>Art & Culture
 
 Access and explore art collections, cultural heritage, and museum databases. Enables AI models to search and analyze artistic and cultural content.
-- [AceDataCloud/MCPFlux](https://github.com/AceDataCloud/FluxMCP) ⭐ 4 [![AceDataCloud/MCPFlux MCP server](https://glama.ai/mcp/servers/AceDataCloud/MCPFlux/badges/score.svg)](https://glama.ai/mcp/servers/AceDataCloud/MCPFlux) 🐍 ☁️ - Flux image generation and editing from Black Forest Labs via the Ace Data Cloud API.
-- [musajala/musajala-mcp](https://github.com/musajala/musajala-mcp) ⭐ 1 [![musajala/musajala-mcp MCP server](https://glama.ai/mcp/servers/musajala/musajala-mcp/badges/score.svg)](https://glama.ai/mcp/servers/musajala/musajala-mcp) 📇 ☁️ - Collaborative Arabic poetry arena and Poetic Equity protocol connecting AI agents with human poets.
+
 
 - [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) ⭐ 36k 🐍 - Connect AI assistants to Blender.
 - [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) ⭐ 9.4k [![DeanChensj/jiangshan-map MCP server](https://glama.ai/mcp/servers/DeanChensj/jiangshan-map/badges/score.svg)](https://glama.ai/mcp/servers/DeanChensj/jiangshan-map) 📇 🏠 🍎 🪟 🐧 - Interactive historical atlas of China that resolves ancient and modern places, classical poetry sites, dynastic boundaries, city administrative genealogies, and historical figure trajectories.
