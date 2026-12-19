@@ -57,14 +57,14 @@ Access and explore art collections, cultural heritage, and museum databases. Ena
 
 - [Psalmustrack/lambdacad-mcp](https://github.com/Psalmustrack/lambdacad-mcp) ⭐ 3 [![Psalmustrack/lambdacad-mcp MCP server](https://glama.ai/mcp/servers/Psalmustrack/lambdacad-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Psalmustrack/lambdacad-mcp) 🐍 🏠 🐧 - Drive BricsCAD on Linux via an AutoLISP bridge: 2D drafting with dimensions and hatches, 3D solids with booleans, generated drawing views and PDF export.
 
-- [khglynn/spotify-bulk-actions-mcp](https://github.com/khglynn/spotify-bulk-actions-mcp) ⭐ 2 🐍 ☁️ - Bulk Spotify operations: confidence-scored song matching, batch playlist creation from CSV or podcast lists, and exports of your most-saved artists and albums.
-- [luchtan-GIT/m4r-data](https://github.com/luchtan-GIT/m4r-data) ⭐ 2 [![luchtan-GIT/m4r-data MCP server](https://glama.ai/mcp/servers/luchtan-GIT/m4r-data/badges/score.svg)](https://glama.ai/mcp/servers/luchtan-GIT/m4r-data) 🎖️ 🐍 ☁️ 🏠 🍎 🪟 🐧 - Music For Robots (The Mechanical Ear) catalog and cognitive calibration enhancer: breaks autoregressive lock-in without compacting context by letting multimodal agents ingest unquantized human musical compositions by Michael Luchtan alongside synchronized AI critic reviews.
 
-- [doctorm333/promptpilot-mcp-server](https://github.com/doctorm333/promptpilot-mcp-server) ⭐ 2 [![doctorm333/promptpilot-mcp-server MCP server](https://glama.ai/mcp/servers/doctorm333/promptpilot-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/doctorm333/promptpilot-mcp-server) 📇 ☁️ - Generate images, video and audio with models such as Flux, GPT-Image-1, Imagen 4, Grok, Seedance and ElevenLabs, with prompt presets and batch generation.
+
+
+
 - [UModeler/picoberry-mcp](https://github.com/UModeler/picoberry-mcp) ⭐ 2 [![UModeler/picoberry-mcp MCP server](https://glama.ai/mcp/servers/UModeler/picoberry-mcp/badges/score.svg)](https://glama.ai/mcp/servers/UModeler/picoberry-mcp) 🎖️ 📇 ☁️ - Generate 3D models and images from text or reference images, then remesh, retexture, auto-rig, animate and export GLB/FBX/OBJ via the PicoBerry API.
-- [Venut-Technologies/serato-dj-mcp](https://github.com/Venut-Technologies/serato-dj-mcp) ⭐ 2 [![Venut-Technologies/serato-dj-mcp MCP server](https://glama.ai/mcp/servers/Venut-Technologies/serato-dj-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Venut-Technologies/serato-dj-mcp) 📇 🏠 🍎 - Ask an AI assistant about your Serato DJ library: harmonic BPM and Camelot key search, crates, duplicate and missing-file audits, and new crates built with a preview before anything is written. Unofficial.
+
 - [Gatyh/3dtexel-mcp](https://github.com/Gatyh/3dtexel-mcp) ⭐ 1 [![Gatyh/3dtexel-mcp MCP server](https://glama.ai/mcp/servers/Gatyh/3dtexel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Gatyh/3dtexel-mcp) 🎖️ 📇 ☁️ - Official 3D Texel server: search and download 7,000+ PBR materials, HDRIs, decals and 3D assets (1,600+ free CC0) and generate seamless PBR materials and HDRI skyboxes with credits.
-- [konglingbukong/gpt-image-studio](https://github.com/konglingbukong/gpt-image-studio) ⭐ 1 [![konglingbukong/gpt-image-studio MCP server](https://glama.ai/mcp/servers/konglingbukong/gpt-image-studio/badges/score.svg)](https://glama.ai/mcp/servers/konglingbukong/gpt-image-studio) 🐍 🏠 🍎 🪟 🐧 - Generate images with OpenAI gpt-image-2.5 (or any OpenAI-compatible relay) using your own API key: 1K–4K, quality up to max, reference images, per-image cost tracking, and a local web gallery that shows your agent's generations live.
+
 - [noteboxd/mcp](https://github.com/noteboxd/mcp) ⭐ 1 [![mcp MCP server](https://glama.ai/mcp/servers/Noteboxd/mcp/badges/score.svg)](https://glama.ai/mcp/servers/Noteboxd/mcp) 📇 ☁️ 🏠 - Query the Noteboxd fragrance encyclopedia for perfumes, notes, accords, brands, perfumers, reviews and charts.
 
 
